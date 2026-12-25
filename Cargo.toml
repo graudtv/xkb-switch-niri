@@ -1,0 +1,17 @@
+[package]
+edition = "2024"
+name = "xkb-switch-niri"
+version = "0.1.0"
+description = "A shared library for Vim keyboard layout switching via niri IPC"
+license = "MIT"
+repository = "https://github.com/graudtv/xkb-switch-niri"
+keywords = ["niri", "xkb", "vim", "nvim"]
+readme = "README.md"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[lib]
+name = "xkbswitchniri"
+crate-type = ["cdylib"]
